@@ -16,7 +16,8 @@ alias gpf="git push -f"
 alias ga="git add"
 alias gr="git restore"
 alias gd="git checkout"
-gdr () {
+alias gdb="git checkout -b"
+gdbr () {
   git checkout -b $1 origin/$1
 }
 alias gamend="git commit --amend --no-edit"
