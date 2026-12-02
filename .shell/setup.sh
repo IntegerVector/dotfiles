@@ -47,5 +47,6 @@ setup () {
   curl -fsSL https://opencode.ai/v2/install | bash
 
   rtk init -g --opencode
+  rtk init -g --copilot
 }
 
