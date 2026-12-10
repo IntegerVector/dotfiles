@@ -3,7 +3,6 @@
 alias l="ls"
 alias ll="ls -alh"
 alias v="vim"
-alias vv="nvim"
 alias g="git"
 alias gs="git status"
 alias gc="git commit -m"
